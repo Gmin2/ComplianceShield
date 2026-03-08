@@ -1,0 +1,12 @@
+{
+  "schedule": "0 */10 * * * *",
+  "evms": [{
+    "chainSelectorName": "ethereum-testnet-sepolia",
+    "riskRegistryAddress": "0x18325E75fe862D93bEC029303cCe280EbD0DDef2",
+    "complianceGuardAddress": "0xefC3837e4f568102AfbC053F5f71ab1BCC541d7d",
+    "gasLimit": "1000000"
+  }],
+  "reserveApiUrl": "http://localhost:3002",
+  "owner": "0x2eAB963E2dF2fcfdff673820a2e79F029f49C003",
+  "onchainLiabilities": "900000000000"
+}
