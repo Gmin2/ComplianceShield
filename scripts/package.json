@@ -1,0 +1,18 @@
+{
+  "name": "@compliance-shield/scripts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "deposit": "bun run src/deposit.ts",
+    "balances": "bun run src/check-balances.ts",
+    "transfer": "bun run src/compliant-transfer.ts",
+    "withdraw": "bun run src/withdraw.ts"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0",
+    "viem": "^2.47.0"
+  },
+  "devDependencies": {
+    "@types/bun": "1.2.21"
+  }
+}
