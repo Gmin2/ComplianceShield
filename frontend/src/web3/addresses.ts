@@ -5,9 +5,7 @@ export const contracts = {
   vault: "0xE588a6c73933BFD66Af9b4A07d48bcE59c0D2d13" as `0x${string}`,
 };
 
-export const VAULT_API_BASE = import.meta.env.DEV
-  ? "/api/vault"
-  : "https://convergence2026-token-api.cldev.cloud";
+export const VAULT_API_BASE = "/api/vault";
 
 export const EIP712_DOMAIN = {
   name: "CompliantPrivateTokenDemo",

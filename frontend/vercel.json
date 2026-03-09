@@ -1,5 +1,6 @@
 {
   "rewrites": [
+    { "source": "/api/vault/:path*", "destination": "https://convergence2026-token-api.cldev.cloud/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
